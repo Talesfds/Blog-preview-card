@@ -1,0 +1,73 @@
+:root{
+  font-family: "Figtree", sans-serif;
+}
+
+body{
+  background-color: #F4D04E;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main{
+  background-color: #FFFFFF;
+  width: 384px;
+  height: 522px;
+  border-radius: 20px;
+  border: 1px solid black;
+  box-shadow: 10px 10px 0px black;
+}
+
+#img1{
+  width: 336px;
+  height: 200px;
+  border-radius: 10px;
+  margin: 24px 24px
+}
+
+#titulo{
+  background-color: #F4D04E;
+  width: 82px;
+  height: 29px;
+  margin-left: 24px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+#p1{
+  margin-left: 24px;
+  margin-bottom: 12px;
+}
+
+h1{
+  font-size: 24px;
+  margin-left: 24px;
+  margin-top: 12px;
+}
+
+#p2{
+  margin-left: 24px;
+  margin-bottom: 24px;
+  color: #6B6B6B;
+}
+
+#perfil{
+  margin-left: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  font-weight: bold;
+  font-size: 14px;
+  align-items: center; /* alinha verticalmente */
+  gap: 12px; /* espaço entre imagem e texto */
+}
+
+#avatar{
+  width: 32px;
+  height: 32px;
+}
